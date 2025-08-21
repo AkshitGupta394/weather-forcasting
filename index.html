@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <title>Weather Application</title>
+</head>
+<body>
+    <div class="alert">
+        <h3>City not found or invalid input</h3>
+    </div>
+    <div class="weatherReport">
+        <div class="heading">
+            <i class='bx bx-chevrons-left backArrow'></i>
+            <h1>Weather Application</h1>
+        </div>
+        <div class="weatherPart">
+            <img class="weatherIcon" src="images/haze.svg" alt="">
+            <div class="temp">
+                <span class="num">27</span>
+                <span class="deg">°C</span>
+            </div>
+            <div class="weather">Haze</div>
+            <div class="location">
+                <i class='bx bx-location-plus'></i>
+                <span>JAIPUR</span>
+            </div>
+            <div class="otherDetails">
+                <div class="column feels">
+                    <box-icon class="icon" type='solid' name='thermometer' size='cssSize'></box-icon>
+                    <div class="details">
+                        <div class="temp">
+                            <span class="num feel">27</span>
+                            <span class="deg">°C</span>
+                        </div>
+                        <p>Feels Like</p>
+                    </div>
+                </div>
+                <div class="column humidity">
+                    <box-icon class="icon" type='solid' name='droplet-half' size='cssSize'></box-icon>
+                    <div class="details">
+                        <span class="num humid">60%</span>
+                        <p>Humidity</p>
+                    </div>
+                </div>
+                <div class="column wind">
+                    <box-icon class="icon" name='wind' size="cssSize"></box-icon>
+                    <div class="details">
+                        <span class="num windSpeed">0 m/s</span>
+                        <p>Wind Speed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+        <div class="search">
+            <div class="heading">
+                <h2>Weather Application</h2>
+            </div>
+            <div class="searchBox">
+                <input type="text" placeholder="Enter your city name">
+                <span>OR</span>
+                <div class="location">
+                    <button id="currentLocation">
+                        <h5>Current Location</h5>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="colors">
+            <div class="color" style="background-color: red;"></div>
+            <div class="color" style="background-color: blue;"></div>
+            <div class="color" style="background-color: pink;"></div>
+            <div class="color" style="background-color: orange;"></div>
+            <div class="color" style="background-color: purple;"></div>
+            <div class="color" style="background-color: green;"></div>
+            <div class="color" style="background-color: #008080;"></div>
+            <div class="color" style="background-color: #C34CFF;"></div>
+            <div class="color" style="background-color: #4161D8;"></div>
+            <div class="color" style="background-color: #f358e9;"></div>
+        </div>
+        <div class="footer">
+            <p>BY - Harsh Agarwal</p>
+        </div>
+    
+    <script src="https://unpkg.com/boxicons@2.1.4/dist/boxicons.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
